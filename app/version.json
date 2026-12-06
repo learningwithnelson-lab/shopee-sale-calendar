@@ -1,6 +1,6 @@
 {
-    "versionCode":  11,
-    "versionName":  "2.7",
+    "versionCode":  12,
+    "versionName":  "2.8",
     "url":  "https://raw.githubusercontent.com/learningwithnelson-lab/shopee-sale-calendar/main/app/VoucherHunter.apk",
-    "notes":  "Cài đặt → Chế độ: Cả hai / Chỉ săn Xu / Chỉ săn voucher"
+    "notes":  "Sửa lỗi video dừng vì \u0027Shopee was closed\u0027: chờ rồi tự mở lại Shopee"
 }
