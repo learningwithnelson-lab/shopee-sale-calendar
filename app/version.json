@@ -1,6 +1,6 @@
 {
-    "versionCode":  26,
-    "versionName":  "4.2",
+    "versionCode":  28,
+    "versionName":  "4.4",
     "url":  "https://raw.githubusercontent.com/learningwithnelson-lab/shopee-sale-calendar/main/app/VoucherHunter.apk",
-    "notes":  "4.2: Sửa lỗi kéo ngang liên tục trên trang live khi săn/tự lưu voucher (live không phải hàng voucher). Thanh mốc tab Xu theo số phút Shopee tính (16 Xu/phút tới 90 phút). Icon Xu hiện đúng trên Android cũ."
+    "notes":  "4.4: Luôn ở tab Live (sau khi xem ví thưởng và khi lỡ sang tab Video thì tự về Live, vì Xu theo phút chỉ tính ở live). Đóng thông báo \u0027Chúc mừng… Hoàn tất\u0027 bằng nút của nó, không bấm Back nên không mất tiến độ deal. Tự đóng quảng cáo/popup giữa màn hình."
 }
