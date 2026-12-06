@@ -1,6 +1,6 @@
 {
-    "versionCode":  17,
-    "versionName":  "3.3",
+    "versionCode":  18,
+    "versionName":  "3.4",
     "url":  "https://raw.githubusercontent.com/learningwithnelson-lab/shopee-sale-calendar/main/app/VoucherHunter.apk",
-    "notes":  "Săn Xu trong tab Video; xem đủ \u0027Xem 30 giây\u0027 trước khi lướt"
+    "notes":  "Sửa lỗi lướt video nhảy sang tab Thông báo/Tôi; đã thử trên máy: nhận +200 Xu live 10 phút"
 }
