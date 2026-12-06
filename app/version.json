@@ -1,6 +1,6 @@
 {
-    "versionCode":  19,
-    "versionName":  "3.5",
+    "versionCode":  20,
+    "versionName":  "3.6",
     "url":  "https://raw.githubusercontent.com/learningwithnelson-lab/shopee-sale-calendar/main/app/VoucherHunter.apk",
-    "notes":  "Đã thử trên máy: săn voucher chỉ trong Shopee, không mở nhầm ShopeePay; chỉ ghi khi lưu thật; nút tự bấm luôn chạy dù đang ở chế độ khác"
+    "notes":  "3.6: Live \u0026 Video lấy Xu trước, sau đó làm nhiệm vụ Xu: ghé trang nhiệm vụ, Siêu nhiệm vụ (lướt 35s), hộp quà 1CLICK (chỉ lượt miễn phí, không bao giờ trả Xu). Bỏ qua mọi nhiệm vụ ShopeePay/trả tiền. Nút mới: Làm nhiệm vụ Xu. Sửa lỗi không tìm thấy tab Video."
 }
