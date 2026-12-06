@@ -1,6 +1,6 @@
 {
-    "versionCode":  25,
-    "versionName":  "4.1",
+    "versionCode":  26,
+    "versionName":  "4.2",
     "url":  "https://raw.githubusercontent.com/learningwithnelson-lab/shopee-sale-calendar/main/app/VoucherHunter.apk",
-    "notes":  "4.1: Sửa icon Xu hiện ô vuông trên Android cũ (8-10) - dùng 💰. Lưu ý máy Oppo: sau mỗi lần cập nhật phải bật lại Trợ năng cho Voucher Hunter."
+    "notes":  "4.2: Sửa lỗi kéo ngang liên tục trên trang live khi săn/tự lưu voucher (live không phải hàng voucher). Thanh mốc tab Xu theo số phút Shopee tính (16 Xu/phút tới 90 phút). Icon Xu hiện đúng trên Android cũ."
 }
