@@ -1,6 +1,6 @@
 {
-    "versionCode":  18,
-    "versionName":  "3.4",
+    "versionCode":  19,
+    "versionName":  "3.5",
     "url":  "https://raw.githubusercontent.com/learningwithnelson-lab/shopee-sale-calendar/main/app/VoucherHunter.apk",
-    "notes":  "Sửa lỗi lướt video nhảy sang tab Thông báo/Tôi; đã thử trên máy: nhận +200 Xu live 10 phút"
+    "notes":  "Đã thử trên máy: săn voucher chỉ trong Shopee, không mở nhầm ShopeePay; chỉ ghi khi lưu thật; nút tự bấm luôn chạy dù đang ở chế độ khác"
 }
