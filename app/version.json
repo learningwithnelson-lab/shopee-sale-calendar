@@ -1,6 +1,6 @@
 {
-    "versionCode":  28,
-    "versionName":  "4.4",
+    "versionCode":  29,
+    "versionName":  "4.5",
     "url":  "https://raw.githubusercontent.com/learningwithnelson-lab/shopee-sale-calendar/main/app/VoucherHunter.apk",
-    "notes":  "4.4: Luôn ở tab Live (sau khi xem ví thưởng và khi lỡ sang tab Video thì tự về Live, vì Xu theo phút chỉ tính ở live). Đóng thông báo \u0027Chúc mừng… Hoàn tất\u0027 bằng nút của nó, không bấm Back nên không mất tiến độ deal. Tự đóng quảng cáo/popup giữa màn hình."
+    "notes":  "4.5: Lỗi khi đọc ví thưởng không còn làm dừng cả phiên (trước đây máy Oppo dừng hẳn, không lướt) - app ghi lỗi, quay lại live và xem tiếp."
 }
