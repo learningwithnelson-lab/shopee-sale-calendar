@@ -1,6 +1,6 @@
 {
-    "versionCode":  7,
-    "versionName":  "2.3",
+    "versionCode":  8,
+    "versionName":  "2.4",
     "url":  "https://raw.githubusercontent.com/learningwithnelson-lab/shopee-sale-calendar/main/app/VoucherHunter.apk",
-    "notes":  "Bấm Lưu tất cả (47), ưu tiên voucher toàn sàn, trượt các hàng voucher ngang, vào tab Thương hiệu/Nổi bật"
+    "notes":  "Tự kéo qua lại từng hàng voucher ngang để lưu hết thẻ, cả khi bạn đang lướt trang voucher"
 }
