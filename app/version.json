@@ -1,6 +1,6 @@
 {
-    "versionCode":  9,
-    "versionName":  "2.5",
+    "versionCode":  10,
+    "versionName":  "2.6",
     "url":  "https://raw.githubusercontent.com/learningwithnelson-lab/shopee-sale-calendar/main/app/VoucherHunter.apk",
-    "notes":  "App tự học nút lưu mới và giờ ra mã thật, bấm voucher giá trị cao trước - không tốn token"
+    "notes":  "Live: ưu tiên ở lại lấy phần nhiều Xu (10 phút), bấm \u0027Nhấn để nhận\u0027, rồi qua video khác lấy Xu 1 phút"
 }
