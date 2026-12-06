@@ -1,6 +1,6 @@
 {
-    "versionCode":  24,
-    "versionName":  "4.0",
+    "versionCode":  25,
+    "versionName":  "4.1",
     "url":  "https://raw.githubusercontent.com/learningwithnelson-lab/shopee-sale-calendar/main/app/VoucherHunter.apk",
-    "notes":  "4.0: Xem Live là chính để nhận nhiều Xu nhất - Shopee trả 16 Xu mỗi phút xem (tới 90 phút/ngày) vào ví Xu video, cộng thêm deal Xem 5/10 phút (100/200 Xu) trên live. App ngồi xem live, lấy mọi deal, bỏ qua live đã lấy, tự học giờ nào hay có deal. Mỗi ngày mở trang Phần thưởng tối đa 2 lần để đọc ví và số phút Shopee đã tính; ví video đủ 10.000 Xu thì rút 10.000 về Shopee Xu (1 lần/ngày). Báo cáo cuối phiên: Xu/phút thật từ ví."
+    "notes":  "4.1: Sửa icon Xu hiện ô vuông trên Android cũ (8-10) - dùng 💰. Lưu ý máy Oppo: sau mỗi lần cập nhật phải bật lại Trợ năng cho Voucher Hunter."
 }
