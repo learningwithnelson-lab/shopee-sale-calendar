@@ -1,6 +1,6 @@
 {
-    "versionCode":  29,
-    "versionName":  "4.5",
+    "versionCode":  31,
+    "versionName":  "4.7",
     "url":  "https://raw.githubusercontent.com/learningwithnelson-lab/shopee-sale-calendar/main/app/VoucherHunter.apk",
-    "notes":  "4.5: Lỗi khi đọc ví thưởng không còn làm dừng cả phiên (trước đây máy Oppo dừng hẳn, không lướt) - app ghi lỗi, quay lại live và xem tiếp."
+    "notes":  "4.7: Vuốt dài hơn để qua live khác (máy màn hình nhỏ như Oppo trước đây đứng yên ở 1 live). Không mở live từ Khám phá (phòng riêng không tính Xu) - lỡ vào thì tự về tab Live. Nếu Shopee không cho chuyển live thì ở yên, 10 phút sau thử lại. Lỗi đọc ví không làm dừng phiên."
 }
