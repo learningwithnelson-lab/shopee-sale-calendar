@@ -1,6 +1,6 @@
 {
-    "versionCode":  6,
-    "versionName":  "2.2",
+    "versionCode":  7,
+    "versionName":  "2.3",
     "url":  "https://raw.githubusercontent.com/learningwithnelson-lab/shopee-sale-calendar/main/app/VoucherHunter.apk",
-    "notes":  "Ở lại livestream đủ 10 phút lấy 300 Xu, chọn deal nhiều Xu nhất, không tự thoát khỏi Shopee Video, hiện đúng số Xu nhận được"
+    "notes":  "Bấm Lưu tất cả (47), ưu tiên voucher toàn sàn, trượt các hàng voucher ngang, vào tab Thương hiệu/Nổi bật"
 }
