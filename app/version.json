@@ -1,6 +1,6 @@
 {
-    "versionCode":  21,
-    "versionName":  "3.7",
+    "versionCode":  23,
+    "versionName":  "3.9",
     "url":  "https://raw.githubusercontent.com/learningwithnelson-lab/shopee-sale-calendar/main/app/VoucherHunter.apk",
-    "notes":  "3.7: Chỉ tập trung xem Video/Live lấy Xu (tự động không làm nhiệm vụ phụ nữa, chỉ điểm danh miễn phí). Khóa mọi nút tiêu Xu: Mua lượt, X Xu để mở, Đổi/Dùng Xu - không bao giờ bấm."
+    "notes":  "3.9: Xem video thông minh hơn - học tab Live/Video nào hay có Xu lớn, bỏ qua live đã lấy Xu, tìm lại sớm hơn khi vừa trúng, nghỉ tìm 30 phút khi trượt 2 lần; nhận Xu trước rồi mới lưu voucher trên live (không bị thoát live); đếm Xu từ video hôm nay."
 }
