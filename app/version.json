@@ -1,6 +1,6 @@
 {
-    "versionCode":  15,
-    "versionName":  "3.1",
+    "versionCode":  16,
+    "versionName":  "3.2",
     "url":  "https://raw.githubusercontent.com/learningwithnelson-lab/shopee-sale-calendar/main/app/VoucherHunter.apk",
-    "notes":  "Sửa: chế độ xem video lướt nhầm trang sản phẩm"
+    "notes":  "Săn voucher: chờ trang tải xong, cuộn bằng vuốt khi cần, ghi lý do khi không lưu được"
 }
