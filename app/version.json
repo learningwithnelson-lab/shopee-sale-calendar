@@ -1,6 +1,6 @@
 {
-    "versionCode":  23,
-    "versionName":  "3.9",
+    "versionCode":  24,
+    "versionName":  "4.0",
     "url":  "https://raw.githubusercontent.com/learningwithnelson-lab/shopee-sale-calendar/main/app/VoucherHunter.apk",
-    "notes":  "3.9: Xem video thông minh hơn - học tab Live/Video nào hay có Xu lớn, bỏ qua live đã lấy Xu, tìm lại sớm hơn khi vừa trúng, nghỉ tìm 30 phút khi trượt 2 lần; nhận Xu trước rồi mới lưu voucher trên live (không bị thoát live); đếm Xu từ video hôm nay."
+    "notes":  "4.0: Xem Live là chính để nhận nhiều Xu nhất - Shopee trả 16 Xu mỗi phút xem (tới 90 phút/ngày) vào ví Xu video, cộng thêm deal Xem 5/10 phút (100/200 Xu) trên live. App ngồi xem live, lấy mọi deal, bỏ qua live đã lấy, tự học giờ nào hay có deal. Mỗi ngày mở trang Phần thưởng tối đa 2 lần để đọc ví và số phút Shopee đã tính; ví video đủ 10.000 Xu thì rút 10.000 về Shopee Xu (1 lần/ngày). Báo cáo cuối phiên: Xu/phút thật từ ví."
 }
