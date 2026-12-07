@@ -1,6 +1,6 @@
 {
-    "versionCode":  35,
-    "versionName":  "5.1",
+    "versionCode":  36,
+    "versionName":  "5.2",
     "url":  "https://raw.githubusercontent.com/learningwithnelson-lab/shopee-sale-calendar/main/app/VoucherHunter.apk",
-    "notes":  "5.1: Hết phút nhận Xu (không còn hộp 30 giây/1/2 phút) thì chỉ lướt tìm deal 5/10/20 phút của người bán, lấy hết không bỏ qua; 15 phút không thấy deal thì tự tắt. Một live có nhiều deal (5, 10, 20 phút) thì lấy từng cái, không bỏ cả live sau deal đầu."
+    "notes":  "5.2: Hết phút nhận Xu thì dò live tìm deal 5/10/20 phút của người bán (lấy hết); dò đủ số live cài đặt (mặc định 20, chọn 10/20/30/50/100 hoặc tự nhập) mà không thấy deal thì tắt, hôm đó không tự chạy lại."
 }
