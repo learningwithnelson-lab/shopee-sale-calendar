@@ -1,6 +1,6 @@
 {
-    "versionCode":  37,
-    "versionName":  "5.3",
+    "versionCode":  38,
+    "versionName":  "5.4",
     "url":  "https://raw.githubusercontent.com/learningwithnelson-lab/shopee-sale-calendar/main/app/VoucherHunter.apk",
-    "notes":  "5.3: Người bán mở lại deal (vd 5 phút 100 Xu lần nữa) thì ở lại lấy tiếp, không lướt đi. Chỉ bỏ qua deal đã ở đủ giờ mà không nhận được."
+    "notes":  "5.4: Deal 5/10/20 phút còn hiện là luôn ở lại lấy (không bỏ vì tính toán), người bán mở lại thì lấy tiếp; chỉ thôi lấy deal đã ở đủ giờ mà không nhận được Xu."
 }
