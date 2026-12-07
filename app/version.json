@@ -1,6 +1,6 @@
 {
-    "versionCode":  52,
-    "versionName":  "5.18",
+    "versionCode":  53,
+    "versionName":  "5.19",
     "url":  "https://raw.githubusercontent.com/learningwithnelson-lab/shopee-sale-calendar/main/app/VoucherHunter.apk",
-    "notes":  "5.18: còn chữ \u0027Nhấn để nhận\u0027 thì ở lại bấm nhận thêm tối đa 4 phút, không bỏ deal đã xem đủ"
+    "notes":  "5.19: tự đóng bảng sản phẩm che live (trước đây vuốt chỉ cuộn bảng, kẹt 1 live); không bỏ deal khi còn chữ Nhấn để nhận"
 }
