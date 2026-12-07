@@ -1,6 +1,6 @@
 {
-    "versionCode":  46,
-    "versionName":  "5.12",
+    "versionCode":  47,
+    "versionName":  "5.13",
     "url":  "https://raw.githubusercontent.com/learningwithnelson-lab/shopee-sale-calendar/main/app/VoucherHunter.apk",
-    "notes":  "5.12: thanh thông báo kiểu trình phát nhạc với nút DỪNG / CHẠY to; nhận xong deal đợi 10 giây rồi lướt ngay; mọi thông số chỉnh trong Cài đặt; không chạm/vuốt khi thanh thông báo đang kéo xuống"
+    "notes":  "5.13: tích chọn loại deal được đợi (10.000 ... 100, 50, 10/9/8 Xu, Khác); lấy tối đa 6 deal liên tục mỗi live (chỉnh được)"
 }
