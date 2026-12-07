@@ -1,6 +1,6 @@
 {
-    "versionCode":  33,
-    "versionName":  "4.9",
+    "versionCode":  34,
+    "versionName":  "5.0",
     "url":  "https://raw.githubusercontent.com/learningwithnelson-lab/shopee-sale-calendar/main/app/VoucherHunter.apk",
-    "notes":  "4.9: Tự nhận dạng hộp Xem 30 giây/1 phút/2 phút, đọc thanh tiến độ: thanh chạy thì ở lại, đứng yên 20 giây thì lướt; sắp đầy thì xem cho xong. Deal 5/10 phút được so với tốc độ hộp ngắn để chọn bên nhiều Xu/phút hơn. Chạy liên tục tới khi bấm Dừng; chu kỳ tự chạy mỗi 2/3/4 giờ (tới chu kỳ sau); thống kê Xu/phút theo giờ. Cài đặt thời gian lướt mỗi live. Lưu lịch sử history.csv để phân tích. Sửa lỗi NullPointerException (dừng phiên trên Oppo)."
+    "notes":  "5.0: Trước khi lướt luôn xem lại live: có deal đáng hơn lướt (vd 10 phút 300 Xu) thì ở lại. Tự nhận dạng mọi deal 5/10/15/30 phút, 1 giờ. Cài đặt số giây xem mỗi live: 3/5/8/10/20/30 giây, 1 phút hoặc tự nhập. Hộp ngắn sắp đầy thì xem xong mới lướt. Lướt nhanh hơn (bớt chờ)."
 }
