@@ -1,6 +1,6 @@
 {
-    "versionCode":  48,
-    "versionName":  "5.14",
+    "versionCode":  49,
+    "versionName":  "5.15",
     "url":  "https://raw.githubusercontent.com/learningwithnelson-lab/shopee-sale-calendar/main/app/VoucherHunter.apk",
-    "notes":  "5.14: thêm deal tự nhập (➕ Thêm deal, giữ lâu để xoá)"
+    "notes":  "5.15: dấu tích ✓ gọn, thêm deal tự nhập"
 }
