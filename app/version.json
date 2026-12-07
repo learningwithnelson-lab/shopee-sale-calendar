@@ -1,6 +1,6 @@
 {
-    "versionCode":  38,
-    "versionName":  "5.4",
+    "versionCode":  40,
+    "versionName":  "5.6",
     "url":  "https://raw.githubusercontent.com/learningwithnelson-lab/shopee-sale-calendar/main/app/VoucherHunter.apk",
-    "notes":  "5.4: Deal 5/10/20 phút còn hiện là luôn ở lại lấy (không bỏ vì tính toán), người bán mở lại thì lấy tiếp; chỉ thôi lấy deal đã ở đủ giờ mà không nhận được Xu."
+    "notes":  "5.6: Thấy deal là lấy, lấy xong ở lại xem còn deal thì lấy tiếp, không bao giờ bỏ qua. Ví video chỉ mở 1 lần/ngày sau 21 giờ để rút 10.000 Xu (khi đủ). Số Xu hôm nay tính theo số dư ví hiện trên live (không mở trang)."
 }
