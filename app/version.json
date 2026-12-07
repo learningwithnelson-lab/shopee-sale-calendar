@@ -1,6 +1,6 @@
 {
-    "versionCode":  47,
-    "versionName":  "5.13",
+    "versionCode":  48,
+    "versionName":  "5.14",
     "url":  "https://raw.githubusercontent.com/learningwithnelson-lab/shopee-sale-calendar/main/app/VoucherHunter.apk",
-    "notes":  "5.13: tích chọn loại deal được đợi (10.000 ... 100, 50, 10/9/8 Xu, Khác); lấy tối đa 6 deal liên tục mỗi live (chỉnh được)"
+    "notes":  "5.14: thêm deal tự nhập (➕ Thêm deal, giữ lâu để xoá)"
 }
