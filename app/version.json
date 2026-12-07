@@ -1,6 +1,6 @@
 {
-    "versionCode":  41,
-    "versionName":  "5.7",
+    "versionCode":  42,
+    "versionName":  "5.8",
     "url":  "https://raw.githubusercontent.com/learningwithnelson-lab/shopee-sale-calendar/main/app/VoucherHunter.apk",
-    "notes":  "5.7: Máy/tài khoản có dòng \u00271 đang theo dõi\u0027 ở tab Live (vd J7 Prime): vuốt chậm 2 lần để sang live khác."
+    "notes":  "5.8: ca chạy dài (2-12 giờ hoặc tự nhập 1-24 giờ); hết deal thì nghỉ 60 phút rồi dò lại thay vì tắt cả ngày"
 }
