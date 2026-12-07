@@ -1,6 +1,6 @@
 {
-    "versionCode":  53,
-    "versionName":  "5.19",
+    "versionCode":  54,
+    "versionName":  "5.20",
     "url":  "https://raw.githubusercontent.com/learningwithnelson-lab/shopee-sale-calendar/main/app/VoucherHunter.apk",
-    "notes":  "5.19: tự đóng bảng sản phẩm che live (trước đây vuốt chỉ cuộn bảng, kẹt 1 live); không bỏ deal khi còn chữ Nhấn để nhận"
+    "notes":  "5.20: tự chạy lại khi hệ thống tắt app giữa chừng (thiếu RAM); không mở được tab Video thì tự thử lại thay vì dừng hẳn"
 }
