@@ -1,6 +1,6 @@
 {
-    "versionCode":  40,
-    "versionName":  "5.6",
+    "versionCode":  41,
+    "versionName":  "5.7",
     "url":  "https://raw.githubusercontent.com/learningwithnelson-lab/shopee-sale-calendar/main/app/VoucherHunter.apk",
-    "notes":  "5.6: Thấy deal là lấy, lấy xong ở lại xem còn deal thì lấy tiếp, không bao giờ bỏ qua. Ví video chỉ mở 1 lần/ngày sau 21 giờ để rút 10.000 Xu (khi đủ). Số Xu hôm nay tính theo số dư ví hiện trên live (không mở trang)."
+    "notes":  "5.7: Máy/tài khoản có dòng \u00271 đang theo dõi\u0027 ở tab Live (vd J7 Prime): vuốt chậm 2 lần để sang live khác."
 }
