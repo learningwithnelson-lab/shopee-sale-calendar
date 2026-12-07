@@ -1,6 +1,6 @@
 {
-    "versionCode":  51,
-    "versionName":  "5.17",
+    "versionCode":  52,
+    "versionName":  "5.18",
     "url":  "https://raw.githubusercontent.com/learningwithnelson-lab/shopee-sale-calendar/main/app/VoucherHunter.apk",
-    "notes":  "5.17: chỉnh thời gian đợi deal (− / +) ngay trên thanh thông báo"
+    "notes":  "5.18: còn chữ \u0027Nhấn để nhận\u0027 thì ở lại bấm nhận thêm tối đa 4 phút, không bỏ deal đã xem đủ"
 }
