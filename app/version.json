@@ -1,6 +1,6 @@
 {
-    "versionCode":  43,
-    "versionName":  "5.9",
+    "versionCode":  46,
+    "versionName":  "5.12",
     "url":  "https://raw.githubusercontent.com/learningwithnelson-lab/shopee-sale-calendar/main/app/VoucherHunter.apk",
-    "notes":  "5.9: thời gian nghỉ khi hết deal mặc định 10 phút; mọi thông số chỉnh trong Cài đặt → Thông số chi tiết; thời gian xem mỗi ngày tới 24 giờ"
+    "notes":  "5.12: thanh thông báo kiểu trình phát nhạc với nút DỪNG / CHẠY to; nhận xong deal đợi 10 giây rồi lướt ngay; mọi thông số chỉnh trong Cài đặt; không chạm/vuốt khi thanh thông báo đang kéo xuống"
 }
