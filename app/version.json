@@ -1,6 +1,6 @@
 {
-    "versionCode":  80,
-    "versionName":  "5.46",
+    "versionCode":  82,
+    "versionName":  "5.48",
     "url":  "https://raw.githubusercontent.com/learningwithnelson-lab/shopee-sale-calendar/main/app/VoucherHunter.apk",
-    "notes":  "5.46: Nút \u0027Tự chạy lại khi rời Shopee\u0027 (mặc định tắt = rời Shopee là dừng hẳn). Không dừng nhầm do hộp hệ thống hoặc lúc mới bắt đầu chạy."
+    "notes":  "5.48: Nút \u0027Chạy xuyên đêm không nghỉ\u0027. Oppo vào thẳng tab Live (không bấm nhầm Cho bạn)."
 }
