@@ -1,6 +1,6 @@
 {
-    "versionCode":  76,
-    "versionName":  "5.42",
+    "versionCode":  79,
+    "versionName":  "5.45",
     "url":  "https://raw.githubusercontent.com/learningwithnelson-lab/shopee-sale-calendar/main/app/VoucherHunter.apk",
-    "notes":  "5.42: Nút \u0027Tự chạy lại khi rời Shopee\u0027. Tắt (mặc định): rời Shopee là dừng hẳn, không tính là xong video hôm nay. Bật: như bản cũ."
+    "notes":  "5.45: Nút \u0027Tự chạy lại khi rời Shopee\u0027 (mặc định tắt = rời Shopee là dừng hẳn). Không dừng nhầm khi hộp hệ thống (sao lưu, USB, xin quyền) hiện lên."
 }
