@@ -1,6 +1,6 @@
 {
-    "versionCode":  83,
-    "versionName":  "5.49",
+    "versionCode":  84,
+    "versionName":  "5.50",
     "url":  "https://raw.githubusercontent.com/learningwithnelson-lab/shopee-sale-calendar/main/app/VoucherHunter.apk",
-    "notes":  "5.49: Thoát được phòng live riêng (trước bị kẹt hàng giờ sau 0h). Không dừng khi \u0027Hey Google\u0027 hoặc cửa sổ nổi hiện trên Shopee."
+    "notes":  "5.50: Không còn tự hoãn 15 phút mãi khi màn hình sáng (tưởng bạn đang dùng máy). Ghi log khi bấm Dừng trong app."
 }
