@@ -1,6 +1,6 @@
 {
-    "versionCode":  62,
-    "versionName":  "5.28",
+    "versionCode":  63,
+    "versionName":  "5.29",
     "url":  "https://raw.githubusercontent.com/learningwithnelson-lab/shopee-sale-calendar/main/app/VoucherHunter.apk",
-    "notes":  "5.28: vào live N giây (1-20, từng giây) không thấy deal thì lướt, tính đúng từ lúc vào live; chỉnh ở thanh kéo xuống"
+    "notes":  "5.29: không mở trang Xu / không tự rút nữa (bạn tự rút); bấm hộp mà mở trang Xu thì quay lại, không bấm tiếp; vào thẳng tab Live"
 }
