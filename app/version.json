@@ -1,6 +1,6 @@
 {
-    "versionCode":  71,
-    "versionName":  "5.37",
+    "versionCode":  73,
+    "versionName":  "5.39",
     "url":  "https://raw.githubusercontent.com/learningwithnelson-lab/shopee-sale-calendar/main/app/VoucherHunter.apk",
-    "notes":  "5.37: không bỏ deal khi đọc tên live bị trống; vuốt dừng dưới nút \u0027đang theo dõi\u0027; không tải lại tab Live; nhớ kiểu vuốt từng máy; đồng bộ cài đặt"
+    "notes":  "5.39: máy nào cần 2 lần vuốt mới qua live (J7) thì tự học và vuốt 2 lần liền; vuốt cạnh bên dài hơn, tránh nút \u0027đang theo dõi\u0027; không bỏ deal khi tên live đọc trống"
 }
