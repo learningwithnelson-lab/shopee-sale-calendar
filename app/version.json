@@ -1,6 +1,6 @@
 {
-    "versionCode":  65,
-    "versionName":  "5.31",
+    "versionCode":  70,
+    "versionName":  "5.36",
     "url":  "https://raw.githubusercontent.com/learningwithnelson-lab/shopee-sale-calendar/main/app/VoucherHunter.apk",
-    "notes":  "5.31: vuốt chậm 1 lần và chờ live mới hiện (không vuốt 2-3 lần); mở thẳng tab Live; hộp USB truyền file che Shopee thì tự mở lại Shopee thử tiếp"
+    "notes":  "5.36: vuốt dừng ở dưới nút \u0027đang theo dõi\u0027 (không mở danh sách theo dõi); không bấm lại tab Live khi đang ở live (hết \u0027Đang tải lại trang\u0027); nhớ kiểu vuốt chạy được trên từng máy (1 lần/live); bị đẩy sang live khác lúc đợi deal thì quay lại hoặc lướt tiếp; đồng bộ cài đặt"
 }
