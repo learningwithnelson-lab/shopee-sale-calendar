@@ -1,6 +1,6 @@
 {
-    "versionCode":  60,
-    "versionName":  "5.26",
+    "versionCode":  61,
+    "versionName":  "5.27",
     "url":  "https://raw.githubusercontent.com/learningwithnelson-lab/shopee-sale-calendar/main/app/VoucherHunter.apk",
-    "notes":  "5.26: chạm 1 mức Xu = đợi mức đó và mọi deal cao hơn; deal tự thêm hiện trên thanh kéo xuống; nút ➕ Thêm deal gõ số ngay trên thanh kéo xuống"
+    "notes":  "5.27: kéo thanh thông báo xuống thì app chờ, không mở lại Shopee đè lên (để gõ ➕ Thêm deal được); thanh gọn hơn"
 }
