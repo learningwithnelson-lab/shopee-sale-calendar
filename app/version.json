@@ -1,6 +1,6 @@
 {
-    "versionCode":  101,
-    "versionName":  "5.67",
+    "versionCode":  103,
+    "versionName":  "5.69",
     "url":  "https://raw.githubusercontent.com/learningwithnelson-lab/shopee-sale-calendar/main/app/VoucherHunter.apk",
-    "notes":  "5.67: Tab Drama riêng (nút Chạy Drama, cài đặt, thống kê, tự nhận quà Bất ngờ + bấm Đã hiểu). Vòng lặp Live ↔ Drama: hết Xu Live thì chuyển qua Drama, hết Xu Drama hoặc hết thời gian thì quay lại Live (chọn 1/2/3/5/10/không giới hạn vòng). Lấy tạm deal nhỏ: thêm ô \u0027Lấy tạm thấp nhất\u0027 (mặc định 200 Xu)."
+    "notes":  "5.69: Lịch sử nhận Xu (Live/Drama) + xuất dữ liệu; nút Lưu voucher trên live/video (mặc định tắt); Dừng là dừng hẳn; Drama thoát trang bộ phim, quà Bất ngờ đọc đúng Xu, không nhấn lại hộp quà; không thao tác ngoài Shopee; giữ màn hình khi gặp mảnh ghép; sửa lấy tạm deal, qua ngày mới, Chạy trong bao lâu"
 }
