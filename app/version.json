@@ -1,6 +1,6 @@
 {
-    "versionCode":  87,
-    "versionName":  "5.53",
+    "versionCode":  88,
+    "versionName":  "5.54",
     "url":  "https://raw.githubusercontent.com/learningwithnelson-lab/shopee-sale-calendar/main/app/VoucherHunter.apk",
-    "notes":  "5.53: Khi hiện thanh các shop đang live ở trên đầu, app lướt sang live kế để ẩn (không bấm vào thanh)."
+    "notes":  "5.54: Căn giữa chữ dưới các icon ở thanh dưới màn hình."
 }
