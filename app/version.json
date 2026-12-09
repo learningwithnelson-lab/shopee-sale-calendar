@@ -1,6 +1,6 @@
 {
-    "versionCode":  85,
-    "versionName":  "5.51",
+    "versionCode":  86,
+    "versionName":  "5.52",
     "url":  "https://raw.githubusercontent.com/learningwithnelson-lab/shopee-sale-calendar/main/app/VoucherHunter.apk",
-    "notes":  "5.51: Tự mở lại Shopee khi kẹt ở 1 live hoặc bấm tab Live không vào được (trước kẹt hàng giờ ban đêm)."
+    "notes":  "5.52: Nút gạt Tự rút Xu (mặc định tắt) + chọn số Xu mỗi lần rút 100/1.000/10.000/20.000 trong Cài đặt. Lướt 60 lần không sang live mới thì tự mở lại Shopee."
 }
