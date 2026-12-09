@@ -1,6 +1,6 @@
 {
-    "versionCode":  103,
-    "versionName":  "5.69",
+    "versionCode":  104,
+    "versionName":  "5.70",
     "url":  "https://raw.githubusercontent.com/learningwithnelson-lab/shopee-sale-calendar/main/app/VoucherHunter.apk",
-    "notes":  "5.69: Lịch sử nhận Xu (Live/Drama) + xuất dữ liệu; nút Lưu voucher trên live/video (mặc định tắt); Dừng là dừng hẳn; Drama thoát trang bộ phim, quà Bất ngờ đọc đúng Xu, không nhấn lại hộp quà; không thao tác ngoài Shopee; giữ màn hình khi gặp mảnh ghép; sửa lấy tạm deal, qua ngày mới, Chạy trong bao lâu"
+    "notes":  "5.70: Drama không mở lại được tab thì khởi động lại Shopee rồi vào lại Drama, không dừng hẳn"
 }
