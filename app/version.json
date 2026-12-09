@@ -1,6 +1,6 @@
 {
-    "versionCode":  104,
-    "versionName":  "5.70",
+    "versionCode":  105,
+    "versionName":  "5.71",
     "url":  "https://raw.githubusercontent.com/learningwithnelson-lab/shopee-sale-calendar/main/app/VoucherHunter.apk",
-    "notes":  "5.70: Drama không mở lại được tab thì khởi động lại Shopee rồi vào lại Drama, không dừng hẳn"
+    "notes":  "Drama: bấm \u0027Bấm để nhận\u0027, hộp Bất ngờ xem đủ 2 phút, không lạc sang Live. Thanh thông báo: tích Drama + Live để chạy luân phiên (Drama hết Xu → Live → lặp). Tự bấm Theo dõi shop khi gặp deal từ 300 Xu (đổi trong Cài đặt)."
 }
