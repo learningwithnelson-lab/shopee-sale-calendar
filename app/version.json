@@ -1,6 +1,6 @@
 {
-    "versionCode":  90,
-    "versionName":  "5.56",
+    "versionCode":  92,
+    "versionName":  "5.58",
     "url":  "https://raw.githubusercontent.com/learningwithnelson-lab/shopee-sale-calendar/main/app/VoucherHunter.apk",
-    "notes":  "5.56: Chạy trong bao lâu (1-24 tiếng) rồi đóng Shopee, tắt màn hình. Chuông khi Shopee bắt kéo mảnh ghép. Bảng Xu 7 ngày. Lâu không có deal thì lấy tạm deal nhỏ. Giảm sáng ban đêm."
+    "notes":  "5.58: Tự nâng mức deal (mặc định tắt, mọi thông số chỉnh trong Cài đặt): nhận deal lớn hơn thì chỉ lấy từ mức đó trở lên (kể cả mức lẻ), deal hiếm lấy xong quay lại mức cũ, lâu không thấy thì hạ mức, giờ vắng hạ nhanh hơn, bỏ qua live nhận hụt, cùng Xu ưu tiên deal ngắn. Thống kê deal theo ngày/tuần/tháng."
 }
