@@ -1,6 +1,6 @@
 {
-    "versionCode":  105,
-    "versionName":  "5.71",
+    "versionCode":  106,
+    "versionName":  "5.72",
     "url":  "https://raw.githubusercontent.com/learningwithnelson-lab/shopee-sale-calendar/main/app/VoucherHunter.apk",
-    "notes":  "Drama: bấm \u0027Bấm để nhận\u0027, hộp Bất ngờ xem đủ 2 phút, không lạc sang Live. Thanh thông báo: tích Drama + Live để chạy luân phiên (Drama hết Xu → Live → lặp). Tự bấm Theo dõi shop khi gặp deal từ 300 Xu (đổi trong Cài đặt)."
+    "notes":  "Live: tự bấm \u0027Bấm để nhận\u0027 trong ô PHẦN THƯỞNG khi dò live; ở lại lấy \u0027Xem N phút nhận Bất ngờ\u0027; bấm Điểm danh 7 ngày trên live thay vì thoát ra."
 }
