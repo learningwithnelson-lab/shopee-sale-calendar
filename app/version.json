@@ -1,6 +1,6 @@
 {
-    "versionCode":  108,
-    "versionName":  "5.74",
+    "versionCode":  109,
+    "versionName":  "5.75",
     "url":  "https://raw.githubusercontent.com/learningwithnelson-lab/shopee-sale-calendar/main/app/VoucherHunter.apk",
-    "notes":  "Chuyển \u0027Tự khởi động lại\u0027 (thêm/xoá nhiều giờ) sang tab Cài đặt."
+    "notes":  "Sửa lỗi lướt live bị lạc sang tab Cho bạn: chỉ nhận deal khi đang ở live (ô Bất ngờ hiện cả ở Cho bạn), lạc sang Cho bạn/Video thì bấm lại tab Live ngay."
 }
