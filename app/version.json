@@ -1,6 +1,6 @@
 {
-    "versionCode":  107,
-    "versionName":  "5.73",
+    "versionCode":  108,
+    "versionName":  "5.74",
     "url":  "https://raw.githubusercontent.com/learningwithnelson-lab/shopee-sale-calendar/main/app/VoucherHunter.apk",
-    "notes":  "Tự khởi động lại mỗi ngày (mặc định 00:20, thêm/xoá nhiều giờ trong thẻ Drama): dừng hết, mở lại Shopee rồi chạy tiếp kiếm Xu. Live: lấy \u0027Xem N phút nhận Bất ngờ\u0027, bấm \u0027Bấm để nhận\u0027 khi dò live, Điểm danh 7 ngày trên live."
+    "notes":  "Chuyển \u0027Tự khởi động lại\u0027 (thêm/xoá nhiều giờ) sang tab Cài đặt."
 }
