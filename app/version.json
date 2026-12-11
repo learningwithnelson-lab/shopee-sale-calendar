@@ -1,6 +1,6 @@
 {
-    "versionCode":  117,
-    "versionName":  "5.83",
+    "versionCode":  118,
+    "versionName":  "5.84",
     "url":  "https://raw.githubusercontent.com/learningwithnelson-lab/shopee-sale-calendar/main/app/VoucherHunter.apk",
-    "notes":  "5.83: Làm tối màn hình hơn mức máy cho - nút 🌑 Tối trên thanh thông báo và trong Cài đặt (dùng chung), ☀/🌑 chỉnh độ tối 5% mỗi lần (10-97%), phủ cả thanh trạng thái, giữ tới khi tắt. Cài đặt và thanh thông báo luôn đồng bộ (Drama/Live, deal, thời gian chờ, độ tối)."
+    "notes":  "5.84: Sửa Drama mở lại Shopee mỗi phút (bấm nhầm tab). Giờ săn voucher: lỡ mở trang sản phẩm của voucher thì quay lại ngay, không lướt sản phẩm; không kẹt ở trang khuyến mãi (Shopee Xử Lý), không bấm nhầm \u0027x10\u0027; mở lại Shopee từ trang chủ khi lạc."
 }
