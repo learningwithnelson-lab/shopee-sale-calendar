@@ -1,6 +1,6 @@
 {
-    "versionCode":  111,
-    "versionName":  "5.77",
+    "versionCode":  112,
+    "versionName":  "5.78",
     "url":  "https://raw.githubusercontent.com/learningwithnelson-lab/shopee-sale-calendar/main/app/VoucherHunter.apk",
-    "notes":  "5.77: Live không còn kẹt khi thanh các shop hiện (vuốt ẩn không ăn thì vuốt sang live khác). Drama không bấm Back nhầm khi trang đang tải - hết dừng Drama trên máy chậm."
+    "notes":  "5.78: Hộp Bất ngờ không bắt đứng 1 live/phim nữa (lướt để đồng hồ chạy, đầy thì bấm nhận). Đọc được Shopee tiếng Anh (Viewers, Buy Now...) - hết kẹt ở 1 chỗ, vẫn chặn nút mua."
 }
