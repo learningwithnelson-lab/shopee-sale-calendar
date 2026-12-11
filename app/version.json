@@ -1,6 +1,6 @@
 {
-    "versionCode":  115,
-    "versionName":  "5.81",
+    "versionCode":  116,
+    "versionName":  "5.82",
     "url":  "https://raw.githubusercontent.com/learningwithnelson-lab/shopee-sale-calendar/main/app/VoucherHunter.apk",
-    "notes":  "5.81: Chế độ thông minh - Live hết Xu qua Drama, lặp lại; N vòng liền không có Xu thì thoát Shopee, nghỉ M phút rồi tự chạy lại (cài trong tab Drama). Drama ít bị out: không nhầm tab Cho bạn là Drama, lướt kỹ hơn trước khi mở lại Shopee, bấm đúng tab Drama trên J7/Oppo. Nút Chạy trong app đổi luôn lựa chọn Drama/Live trên thanh thông báo."
+    "notes":  "5.82: Drama bị tạm dừng (nút ▶ giữa màn hình) thì app tự chạm để phát tiếp - không còn lướt mãi rồi mở lại Shopee và rơi ra tab Cho bạn. Kèm 5.81: chế độ thông minh N vòng không Xu thì nghỉ M phút."
 }
