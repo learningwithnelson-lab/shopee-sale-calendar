@@ -1,6 +1,6 @@
 {
-    "versionCode":  110,
-    "versionName":  "5.76",
+    "versionCode":  111,
+    "versionName":  "5.77",
     "url":  "https://raw.githubusercontent.com/learningwithnelson-lab/shopee-sale-calendar/main/app/VoucherHunter.apk",
-    "notes":  "5.76: Nút Drama / Live trên thanh thông báo quyết định chạy gì - chỉ Live = chỉ Live, chỉ Drama = chỉ Drama, cả hai = Drama ↔ Live. Đổi lúc đang chạy thì chuyển ngay. Drama bấm đúng nút Xu dưới \u0027Bấm để nhận\u0027."
+    "notes":  "5.77: Live không còn kẹt khi thanh các shop hiện (vuốt ẩn không ăn thì vuốt sang live khác). Drama không bấm Back nhầm khi trang đang tải - hết dừng Drama trên máy chậm."
 }
