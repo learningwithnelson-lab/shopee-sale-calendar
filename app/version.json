@@ -1,6 +1,6 @@
 {
-    "versionCode":  109,
-    "versionName":  "5.75",
+    "versionCode":  110,
+    "versionName":  "5.76",
     "url":  "https://raw.githubusercontent.com/learningwithnelson-lab/shopee-sale-calendar/main/app/VoucherHunter.apk",
-    "notes":  "Sửa lỗi lướt live bị lạc sang tab Cho bạn: chỉ nhận deal khi đang ở live (ô Bất ngờ hiện cả ở Cho bạn), lạc sang Cho bạn/Video thì bấm lại tab Live ngay."
+    "notes":  "5.76: Nút Drama / Live trên thanh thông báo quyết định chạy gì - chỉ Live = chỉ Live, chỉ Drama = chỉ Drama, cả hai = Drama ↔ Live. Đổi lúc đang chạy thì chuyển ngay. Drama bấm đúng nút Xu dưới \u0027Bấm để nhận\u0027."
 }
