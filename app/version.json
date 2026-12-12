@@ -1,6 +1,6 @@
 {
-    "versionCode":  118,
-    "versionName":  "5.84",
+    "versionCode":  137,
+    "versionName":  "6.03",
     "url":  "https://raw.githubusercontent.com/learningwithnelson-lab/shopee-sale-calendar/main/app/VoucherHunter.apk",
-    "notes":  "5.84: Sửa Drama mở lại Shopee mỗi phút (bấm nhầm tab). Giờ săn voucher: lỡ mở trang sản phẩm của voucher thì quay lại ngay, không lướt sản phẩm; không kẹt ở trang khuyến mãi (Shopee Xử Lý), không bấm nhầm \u0027x10\u0027; mở lại Shopee từ trang chủ khi lạc."
+    "notes":  "6.03: Xu nhận = phần thưởng + đã rút về ví; đợi thông minh Live/Drama; không lướt khi nhiệm vụ chưa hiện; voucher lưu thất bại thì bỏ qua cả ngày; lấy mọi hộp Xu (chip 8-10 lên đầu); tối màn hình khi đặt máy xuống; sửa Drama hết Xu, Live Bất ngờ, đo Xu thật theo ví, học theo loại ngày"
 }
