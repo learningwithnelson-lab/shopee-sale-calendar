@@ -1,6 +1,6 @@
 {
-    "versionCode":  138,
-    "versionName":  "6.04",
+    "versionCode":  139,
+    "versionName":  "6.05",
     "url":  "https://raw.githubusercontent.com/learningwithnelson-lab/shopee-sale-calendar/main/app/VoucherHunter.apk",
-    "notes":  "6.04: hộp phút nhỏ, thưởng nhỏ dưới 100 Xu và Xu Drama được tính vào Xu kiếm được hôm nay; báo cáo ghi deal + hộp nhỏ = tổng"
+    "notes":  "6.05: không sót Xu - đếm hộp phút khi đang đợi deal và khi lướt tìm deal, đếm deal báo bằng thông báo +N Xu; một phần thưởng thấy 2 lần chỉ tính 1 lần"
 }
