@@ -1,6 +1,6 @@
 {
-    "versionCode":  139,
-    "versionName":  "6.05",
+    "versionCode":  140,
+    "versionName":  "6.06",
     "url":  "https://raw.githubusercontent.com/learningwithnelson-lab/shopee-sale-calendar/main/app/VoucherHunter.apk",
-    "notes":  "6.05: không sót Xu - đếm hộp phút khi đang đợi deal và khi lướt tìm deal, đếm deal báo bằng thông báo +N Xu; một phần thưởng thấy 2 lần chỉ tính 1 lần"
+    "notes":  "6.06: thanh kéo xuống hiện tổng Xu cả ngày (Live + Drama + thưởng + điểm danh + nhiệm vụ); đếm Xu điểm danh và nhiệm vụ trên trang voucher"
 }
