@@ -1,6 +1,6 @@
 {
-    "versionCode":  149,
-    "versionName":  "6.15",
+    "versionCode":  150,
+    "versionName":  "6.16",
     "url":  "https://raw.githubusercontent.com/learningwithnelson-lab/shopee-sale-calendar/main/app/VoucherHunter.apk",
-    "notes":  "6.15: Live hết hộp phút và 45 phút không có deal thì dừng (sang voucher / nghỉ / Drama) thay vì lướt mãi"
+    "notes":  "6.16: lịch tự động - Live hết Xu và Drama vẫn hết Xu thì sang săn voucher rồi nghỉ, không lặp Drama ↔ Live"
 }
