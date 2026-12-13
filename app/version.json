@@ -1,6 +1,6 @@
 {
-    "versionCode":  148,
-    "versionName":  "6.14",
+    "versionCode":  149,
+    "versionName":  "6.15",
     "url":  "https://raw.githubusercontent.com/learningwithnelson-lab/shopee-sale-calendar/main/app/VoucherHunter.apk",
-    "notes":  "6.14: không bấm Điểm danh trang chủ khi tắt trang Shopee Xu; không bấm ô ShopeePay / Kích hoạt / liên kết; đợi trang Shopee Xu tải chậm"
+    "notes":  "6.15: Live hết hộp phút và 45 phút không có deal thì dừng (sang voucher / nghỉ / Drama) thay vì lướt mãi"
 }
