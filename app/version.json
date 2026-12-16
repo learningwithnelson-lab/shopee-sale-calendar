@@ -1,6 +1,6 @@
 {
-    "versionCode":  151,
-    "versionName":  "6.17",
+    "versionCode":  154,
+    "versionName":  "6.20",
     "url":  "https://raw.githubusercontent.com/learningwithnelson-lab/shopee-sale-calendar/main/app/VoucherHunter.apk",
-    "notes":  "6.17: hết Xu và không tìm thấy deal thì tự khởi động lại Shopee để dò tiếp Drama → Live (cách nhau ít nhất 50 phút), vẫn hết thì săn voucher / nghỉ rồi lặp lại"
+    "notes":  "6.20: Live chờ hộp Xu hiện trễ tới 60 giây, không kết luận hết Xu quá sớm; hết Xu thì tự dò lại trong ngày kể cả khi chỉ tích Drama hoặc chạy xuyên đêm; máy khoá thì tự chạy khi mở khoá; trợ lý Google tự bật không làm dừng; báo khi cần khởi động lại máy"
 }
