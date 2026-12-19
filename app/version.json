@@ -1,6 +1,6 @@
 {
-    "versionCode":  161,
-    "versionName":  "6.27",
+    "versionCode":  162,
+    "versionName":  "6.28",
     "url":  "https://raw.githubusercontent.com/learningwithnelson-lab/shopee-sale-calendar/main/app/VoucherHunter.apk",
-    "notes":  "6.27: không lướt nhầm ở trang Shopee Xu / trang tập phim; không đứng mãi ở một live khi hộp Bất ngờ không chạy; máy khoá thì tạm dừng, mở khoá tự chạy tiếp"
+    "notes":  "6.28: nút 🎟 săn voucher ở thanh kéo xuống; thứ tự Drama → Live → nhiệm vụ Shopee Xu → săn voucher; không tính voucher đã hết lượt"
 }
