@@ -1,6 +1,6 @@
 {
-    "versionCode":  157,
-    "versionName":  "6.23",
+    "versionCode":  158,
+    "versionName":  "6.24",
     "url":  "https://raw.githubusercontent.com/learningwithnelson-lab/shopee-sale-calendar/main/app/VoucherHunter.apk",
-    "notes":  "6.23: làm nhiệm vụ trang Shopee Xu theo giao diện mới (điểm danh 100 Xu, Xem Drama, Nông Trại, hộp quà 1CLICK, chọn số ngẫu nhiên, Siêu nhiệm vụ, lướt nhận Xu); nút Dừng/Chạy chỉ còn biểu tượng; Xu điểm danh và nhiệm vụ tính vào tổng trong ngày"
+    "notes":  "6.24: đang ở trang Shopee Xu thì thoát ra rồi mới vào Live, không lướt nhầm sản phẩm"
 }
