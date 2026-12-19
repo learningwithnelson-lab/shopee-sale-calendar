@@ -1,6 +1,6 @@
 {
-    "versionCode":  163,
-    "versionName":  "6.29",
+    "versionCode":  164,
+    "versionName":  "6.30",
     "url":  "https://raw.githubusercontent.com/learningwithnelson-lab/shopee-sale-calendar/main/app/VoucherHunter.apk",
-    "notes":  "6.29: đếm đủ Xu quà ở Live; không nghỉ 30 phút khi Live vẫn còn Xu; không bấm nhầm ở trang Phần thưởng; Kho voucher không lưu nhầm; mở app thì màn hình sáng lại"
+    "notes":  "Moi khung gio sale chi san voucher 1 lan, khong lap lai"
 }
