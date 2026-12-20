@@ -1,6 +1,6 @@
 {
-    "versionCode":  166,
-    "versionName":  "6.32",
+    "versionCode":  167,
+    "versionName":  "6.33",
     "url":  "https://raw.githubusercontent.com/learningwithnelson-lab/shopee-sale-calendar/main/app/VoucherHunter.apk",
-    "notes":  "Khong bo qua deal Xu lon (100 Xu tro len), ke ca o trang Dang theo doi"
+    "notes":  "6.33: lam du nhiem vu Shopee Xu (danh sach nhiem vu, nut Nhan, Sieu nhiem vu, hop qua mien phi 3 luot/ngay)"
 }
