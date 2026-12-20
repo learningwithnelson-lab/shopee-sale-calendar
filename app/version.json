@@ -1,6 +1,6 @@
 {
-    "versionCode":  168,
-    "versionName":  "6.34",
+    "versionCode":  169,
+    "versionName":  "6.35",
     "url":  "https://raw.githubusercontent.com/learningwithnelson-lab/shopee-sale-calendar/main/app/VoucherHunter.apk",
-    "notes":  "6.34: dang nghi ma live tren man hinh co deal dung muc da chon thi chay tiep ngay, khong doi het 10 phut nghi"
+    "notes":  "6.35: lam nhiem vu Xu giu man hinh sang, mo du 3 luot qua mien phi, dem dung so Xu nhan duoc; nut Dung/Chay tu doi; sua chu thich"
 }
