@@ -1,6 +1,6 @@
 {
-    "versionCode":  169,
-    "versionName":  "6.35",
+    "versionCode":  170,
+    "versionName":  "6.36",
     "url":  "https://raw.githubusercontent.com/learningwithnelson-lab/shopee-sale-calendar/main/app/VoucherHunter.apk",
-    "notes":  "6.35: lam nhiem vu Xu giu man hinh sang, mo du 3 luot qua mien phi, dem dung so Xu nhan duoc; nut Dung/Chay tu doi; sua chu thich"
+    "notes":  "6.36: them nhiem vu Xu Lazada (diem danh, xem/luot mien phi, bam Nhan) - nut cam trong tab Xu va chay trong lich tu dong; khong choi game, khong mua"
 }
