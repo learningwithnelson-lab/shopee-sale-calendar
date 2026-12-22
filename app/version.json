@@ -1,6 +1,6 @@
 {
-    "versionCode":  172,
-    "versionName":  "6.38",
+    "versionCode":  173,
+    "versionName":  "6.39",
     "url":  "https://raw.githubusercontent.com/learningwithnelson-lab/shopee-sale-calendar/main/app/VoucherHunter.apk",
-    "notes":  "6.38: Lazada - hung mua nhin giot nuoc ne bom (Android 11+), lay voucher mien phi, tuoi/ban/doi Xu chac hon; Lazada chi chay sau khi Shopee xong va tu dung khi toi gio sale Shopee"
+    "notes":  "6.39: Lazada Merge Boss tu choi (Android 11+): bam ban ra do, ghep mon giong nhau, giao hang cho khach, bo qua mon to nhen; dung khi het nang luong hoac toi gio sale Shopee"
 }
