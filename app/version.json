@@ -1,6 +1,6 @@
 {
-    "versionCode":  174,
-    "versionName":  "6.40",
+    "versionCode":  175,
+    "versionName":  "6.41",
     "url":  "https://raw.githubusercontent.com/learningwithnelson-lab/shopee-sale-calendar/main/app/VoucherHunter.apk",
-    "notes":  "6.40: Lazada GogoMatch tu choi (Android 11+, nhan mau theo sac do, khong bam nut mua tim); Merge Boss bo tram nang luong - het nang luong thi dung, hom sau choi tiep"
+    "notes":  "6.41: Lazada chi lam nhiem vu (trang Xu + LazLand) roi tuoi cay; bo Egg, Merge Boss, GogoMatch khoi luot hang ngay"
 }
