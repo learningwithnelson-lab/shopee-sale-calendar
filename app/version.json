@@ -1,6 +1,6 @@
 {
-    "versionCode":  170,
-    "versionName":  "6.36",
+    "versionCode":  171,
+    "versionName":  "6.37",
     "url":  "https://raw.githubusercontent.com/learningwithnelson-lab/shopee-sale-calendar/main/app/VoucherHunter.apk",
-    "notes":  "6.36: them nhiem vu Xu Lazada (diem danh, xem/luot mien phi, bam Nhan) - nut cam trong tab Xu va chay trong lich tu dong; khong choi game, khong mua"
+    "notes":  "6.37: Lazada choi LazLand (lay nuoc gieng/qua/co, hung mua, nhiem vu lay nuoc, tuoi, ban cam, doi tien giay lay Xu), Egg nhan voucher, mo game 15s lay Xu nhiem vu"
 }
