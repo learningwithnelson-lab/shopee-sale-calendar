@@ -1,6 +1,6 @@
 {
-    "versionCode":  175,
-    "versionName":  "6.41",
+    "versionCode":  176,
+    "versionName":  "6.42",
     "url":  "https://raw.githubusercontent.com/learningwithnelson-lab/shopee-sale-calendar/main/app/VoucherHunter.apk",
-    "notes":  "6.41: Lazada chi lam nhiem vu (trang Xu + LazLand) roi tuoi cay; bo Egg, Merge Boss, GogoMatch khoi luot hang ngay"
+    "notes":  "6.42: Lazada diem danh ngay moi (nut Diem danh / Nhan 2500); LazLand khong tu doi tien giay (de danh), dong hop Ban trai cay khi khong co qua; bo qua nhiem vu Ghep dong vat"
 }
