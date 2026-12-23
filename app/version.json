@@ -1,6 +1,6 @@
 {
-    "versionCode":  178,
-    "versionName":  "6.44",
+    "versionCode":  179,
+    "versionName":  "6.45",
     "url":  "https://raw.githubusercontent.com/learningwithnelson-lab/shopee-sale-calendar/main/app/VoucherHunter.apk",
-    "notes":  "6.44: LazLand Hung Le mo duoc va choi du 5 luot (kiem tra bang anh chup); nho co quanh goc"
+    "notes":  "6.45: Shopee Nong Trai (Android 11+): ghe 3 tro lay nuoc, Tiem tap hoa luot 30s, Shop de cu luot 7 shop, nhan thuong nuoc (chi nut cam/vang), tuoi cay; khong bam Mua ngay, Cho nuoc, Moi ban"
 }
