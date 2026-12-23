@@ -1,6 +1,6 @@
 {
-    "versionCode":  176,
-    "versionName":  "6.42",
+    "versionCode":  177,
+    "versionName":  "6.43",
     "url":  "https://raw.githubusercontent.com/learningwithnelson-lab/shopee-sale-calendar/main/app/VoucherHunter.apk",
-    "notes":  "6.42: Lazada diem danh ngay moi (nut Diem danh / Nhan 2500); LazLand khong tu doi tien giay (de danh), dong hop Ban trai cay khi khong co qua; bo qua nhiem vu Ghep dong vat"
+    "notes":  "6.43: LazLand tu tim va nho co quanh goc cay (Android 11+) de lay them nuoc"
 }
