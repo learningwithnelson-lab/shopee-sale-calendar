@@ -1,6 +1,6 @@
 {
-    "versionCode":  190,
-    "versionName":  "6.56",
+    "versionCode":  193,
+    "versionName":  "6.59",
     "url":  "https://raw.githubusercontent.com/learningwithnelson-lab/shopee-sale-calendar/main/app/VoucherHunter.apk",
-    "notes":  "6.56: Het hop nho thi luot nhanh hon tim GO, van cho du 15 giay de khong bo lo deal 200/300 Xu; cong Xu trung GO vao tong trong ngay; sua nut Dung/Chay hien sai"
+    "notes":  "6.59: Deal tu 100 Xu luon duoc lay truoc vong quay GO; sua loi bam lech o GO; chi bam QUAY khi thay dung vong quay"
 }
