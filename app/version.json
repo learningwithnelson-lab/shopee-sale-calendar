@@ -1,6 +1,6 @@
 {
-    "versionCode":  188,
-    "versionName":  "6.54",
+    "versionCode":  190,
+    "versionName":  "6.56",
     "url":  "https://raw.githubusercontent.com/learningwithnelson-lab/shopee-sale-calendar/main/app/VoucherHunter.apk",
-    "notes":  "6.54: San vong quay GO tren live (theo doi shop truoc, doi het gio roi quay, toi da 10 lan/ngay); sua loi dem trung 7.000 Xu diem danh; sua loi app tu huy cap nhat"
+    "notes":  "6.56: Het hop nho thi luot nhanh hon tim GO, van cho du 15 giay de khong bo lo deal 200/300 Xu; cong Xu trung GO vao tong trong ngay; sua nut Dung/Chay hien sai"
 }
