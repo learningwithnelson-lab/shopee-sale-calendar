@@ -1,6 +1,6 @@
 {
-    "versionCode":  179,
-    "versionName":  "6.45",
+    "versionCode":  188,
+    "versionName":  "6.54",
     "url":  "https://raw.githubusercontent.com/learningwithnelson-lab/shopee-sale-calendar/main/app/VoucherHunter.apk",
-    "notes":  "6.45: Shopee Nong Trai (Android 11+): ghe 3 tro lay nuoc, Tiem tap hoa luot 30s, Shop de cu luot 7 shop, nhan thuong nuoc (chi nut cam/vang), tuoi cay; khong bam Mua ngay, Cho nuoc, Moi ban"
+    "notes":  "6.54: San vong quay GO tren live (theo doi shop truoc, doi het gio roi quay, toi da 10 lan/ngay); sua loi dem trung 7.000 Xu diem danh; sua loi app tu huy cap nhat"
 }
