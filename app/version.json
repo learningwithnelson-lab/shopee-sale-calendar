@@ -1,6 +1,6 @@
 {
-    "versionCode":  199,
-    "versionName":  "6.65",
+    "versionCode":  200,
+    "versionName":  "6.66",
     "url":  "https://raw.githubusercontent.com/learningwithnelson-lab/shopee-sale-calendar/main/app/VoucherHunter.apk",
-    "notes":  "GO: mo san vong quay truoc gio, bam QUAY ngay khi het gio; theo doi shop truoc khi quay; con luot GO thi luot lau hon"
+    "notes":  "GO: bo kieu mo san va bam don; giu phan theo doi shop truoc khi quay; may tat app giua chung thi app tu chay lai trong khoang 1 phut"
 }
