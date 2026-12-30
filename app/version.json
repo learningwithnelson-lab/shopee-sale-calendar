@@ -1,6 +1,6 @@
 {
-    "versionCode":  197,
-    "versionName":  "6.63",
+    "versionCode":  199,
+    "versionName":  "6.65",
     "url":  "https://raw.githubusercontent.com/learningwithnelson-lab/shopee-sale-calendar/main/app/VoucherHunter.apk",
-    "notes":  "6.63: nut choi rieng Shopee Xep Gach (Android 11 tro len), chi dung tro giup mien phi, khong tra Xu, 3 van moi ngay (doi duoc)."
+    "notes":  "GO: mo san vong quay truoc gio, bam QUAY ngay khi het gio; theo doi shop truoc khi quay; con luot GO thi luot lau hon"
 }
